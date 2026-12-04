@@ -4,6 +4,7 @@ permalink: /awards/
 author_profile: true
 ---
 
+- CIST Best Paper Award Nomination, 2026.
 - INFORMS ISS Cluster Best Paper Award, 2025
 - DSI Best Interdisciplinary Paper Award, 2025
 - Outstanding Research Award, UW ISOM, 2025
