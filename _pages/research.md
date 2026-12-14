@@ -44,9 +44,9 @@ author_profile: true
     - *Preliminary version appears in INFORMS 2026 (San Francisco), DSI 2026 (San Francisco).*
     - *[Structural Estimation], [Learning Model], [Reduced-form Analyses]*
 
-7. *When Content is Goliath and Algorithm is David: The Style and Semantic Effects of Generative Search Engine
+7. *[When Content is Goliath and Algorithm is David: The Style and Semantic Effects of Generative Search Engine](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4729503)
     - *Preliminary version appears in Biz&GenAI 2023 (Wharton@San Francisco), INFORMS 2023 (Phoenix), Biz&AI 2024 (UTD@Dallas).*
-    - ◑ *[Reduced-form Analyses]*
+    - ◑ *[Reduced-form Analyses], [Analytical Model]*
 
 8. Multimodal AI Feedback Improves Teaching Quality and Student Engagement Nationwide But Unevenly
     - *Preliminary version appears in TRICS 2026 (Tulane), INFORMS 2026 (San Francisco), WITS 2026 (Lisbon, Portugal).*
