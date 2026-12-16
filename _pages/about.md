@@ -10,7 +10,7 @@ redirect_from:
 
 *Expanding Intelligence. Advancing Humanity.*
 
-I am a Postdoctoral Research Fellow affiliated with the Center for Science of Science & Innovation at Kellogg, led by [Dashun Wang](https://www.dashunwang.com/). I am also affiliated with the Northwestern Innovation Institute (NII) and the Ryan Institute on Complexity. We're building unique platforms and exciting research to cultivate intelligence, connect it, and maximize its impact. More on our "startup" effort to ask and solve first-order questions soon.
+I am a Postdoctoral Research Fellow affiliated with the Center for Science of Science & Innovation at Kellogg, led by [Dashun Wang](https://www.dashunwang.com/). I am also affiliated with the Northwestern Innovation Institute (NII) and the Ryan Institute on Complexity. We're building new platforms to strengthen the connection between academia and industry. More soon on our "startup" effort to explore first-order research questions and build real applications.
 
 I got my PhD in Information Systems at the Michael G. Foster School of Business, University of Washington (2026). I was fortunate to work under the supervision of Professor [Yong Tan](http://faculty.washington.edu/ytan/index.htm). Before my Ph.D. career, I studied Information Management and Information Systems at the School of Economics and Management, Tsinghua University (2016-2021).
 
@@ -26,4 +26,4 @@ For professional contact, please email cedric.x.xu@gmail.com. (For communication
 
 *Note: Only the papers listed on this website represent my views.*
 
-*Updated: 2026/11*
+*Updated: 2026/12*
