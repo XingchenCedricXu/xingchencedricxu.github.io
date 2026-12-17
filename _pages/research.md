@@ -88,18 +88,19 @@ author_profile: true
 
 ## (Open-Source) LLM/VLM Building and Evaluation
 
-1. [Open-Source Multimodal Moxin Models with Moxin-VLM and Moxin-VLA](https://arxiv.org/abs/2512.22208)
+1. [PhyGround: Benchmarking Physical Reasoning in Generative World Models](https://arxiv.org/abs/2605.10806)
+    - ***ICLR 2027.***
+    - [*Repository Link*](https://phyground.github.io/)
+    - *[World Model], [Benchmark]*
+
+2. [Open-Source Multimodal Moxin Models with Moxin-VLM and Moxin-VLA](https://arxiv.org/abs/2512.22208)
     - [*Repository Link*](https://huggingface.co/moxin-org/Moxin-7B-VLM)
     - *[Visual Language Model], [Visual Language Action]*
 
-2. [7B Fully Open Source Moxin-LLM -- From Pretraining to GRPO-based Reinforcement Learning Enhancement](https://arxiv.org/abs/2412.06845)
-    - ***ICLR 2025 SCI-FM.***
+3. [7B Fully Open Source Moxin-LLM -- From Pretraining to GRPO-based Reinforcement Learning Enhancement](https://arxiv.org/abs/2412.06845)
+    - *Technical report appears in ICLR 2025 SCI-FM.*
     - [*Repository Link*](https://github.com/moxin-org/Moxin-LLM)
     - *[Large Language Model]*
-
-3. [PhyGround: Benchmarking Physical Reasoning in Generative World Models](https://arxiv.org/abs/2605.10806)
-    - [*Repository Link*](https://phyground.github.io/)
-    - *[World Model], [Benchmark]*
 
 ---
 
