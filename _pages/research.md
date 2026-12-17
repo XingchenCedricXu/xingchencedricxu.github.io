@@ -89,7 +89,7 @@ author_profile: true
 ## (Open-Source) LLM/VLM Building and Evaluation
 
 1. [PhyGround: Benchmarking Physical Reasoning in Generative World Models](https://arxiv.org/abs/2605.10806)
-    - ***ICLR 2027.***
+    - ***ICLR, 2027.***
     - [*Repository Link*](https://phyground.github.io/)
     - *[World Model], [Benchmark]*
 
