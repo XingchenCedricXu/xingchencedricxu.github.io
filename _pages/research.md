@@ -48,10 +48,6 @@ author_profile: true
     - *Preliminary version appears in Biz&GenAI 2023 (Wharton@San Francisco), INFORMS 2023 (Phoenix), Biz&AI 2024 (UTD@Dallas).*
     - ◑ *[Reduced-form Analyses], [Analytical Model]*
 
-8. Multimodal AI Feedback Improves Teaching Quality and Student Engagement Nationwide But Unevenly
-    - *Preliminary version appears in TRICS 2026 (Tulane), INFORMS 2026 (San Francisco), WITS 2026 (Lisbon, Portugal).*
-    - ● *[Reduced-form Analyses]*
-
 ## Information Economics (Information and Platform Design/Algorithms)
 
 1. *[Social Audience Size as a Reference Point: Evidence from a Field Experiment](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2022.03144)
