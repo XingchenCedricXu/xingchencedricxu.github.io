@@ -50,9 +50,12 @@
 
 .page__content {
 
+  /* section headings: short accent underline, as wide as the text */
   h2 {
-    padding-bottom: 0.5em;
-    border-bottom: 1px solid $border-color;
+    width: -moz-fit-content;
+    width: fit-content;
+    padding-bottom: 0.4em;
+    border-bottom: 2px solid $primary-color;
   }
 
   p, li, dl {

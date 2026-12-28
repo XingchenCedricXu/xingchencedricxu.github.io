@@ -1,0 +1,144 @@
+/* ==========================================================================
+   RESEARCH PAGE
+   Applies to pages with `classes: research` in their front matter.
+
+   Expected Markdown per paper:
+
+   1. *[Paper title](link)
+       - ***Journal status or award.***      -> accent colour
+       - *Preliminary versions, notes.*      -> muted line
+       - [*Repository Link*](link)           -> outlined pill
+       - ● `Tag one` `Tag two`               -> boxed tags
+   ========================================================================== */
+
+.research .page__content {
+  /* a backdrop of its own, so the motto image below has something to blend with */
+  background: $background-color;
+
+  /* key to the markers, above the first section */
+  > p {
+    margin-bottom: 0.5em;
+    color: $gray;
+    font-size: 0.9em;
+  }
+
+  /* blend the motto image's white backdrop into the page */
+  > p img {
+    mix-blend-mode: multiply;
+  }
+
+  /* one paper per row, separated by hairlines */
+  > ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: paper;
+
+    > li {
+      position: relative;
+      margin: 0;
+      padding: 1em 0 1em 2em;
+      font-weight: 600;
+      line-height: 1.4;
+      border-bottom: 1px solid $border-color;
+      counter-increment: paper;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+
+      &:before {
+        content: counter(paper) ".";
+        position: absolute;
+        left: 0;
+        color: $gray;
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* titles stay ink so the journal and award lines carry the accent */
+      > a {
+        color: $text-color;
+        text-decoration-color: $light-gray;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.2em;
+
+        &:hover {
+          color: $primary-color;
+          text-decoration-color: $primary-color;
+        }
+      }
+    }
+
+    /* detail lines under each title */
+    ul {
+      margin: 0.45em 0 0;
+      padding: 0;
+      list-style: none;
+      font-weight: normal;
+
+      > li {
+        margin: 0 0 0.2em;
+        color: $gray;
+        font-size: 0.86em;
+        line-height: 1.55;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+
+      em {
+        font-style: normal;
+      }
+
+      /* journal status and awards */
+      strong {
+        color: $primary-color;
+        font-weight: 600;
+      }
+
+      /* method tags, written as `inline code` */
+      code {
+        display: inline-block;
+        margin: 0.25em 0.3em 0 0;
+        padding: 0.15em 0.65em;
+        color: $primary-color;
+        font-family: $sans-serif;
+        font-size: 0.86em;
+        line-height: 1.5;
+        background: $lighter-gray;
+        border: 0;
+        border-radius: 6px;
+        box-shadow: none;
+
+        &:before,
+        &:after {
+          content: none;
+        }
+      }
+
+      /* a line that is only a link, e.g. a repository */
+      > li > a:only-child {
+        display: inline-block;
+        margin: 0.2em 0;
+        padding: 0.1em 0.8em;
+        color: $primary-color;
+        font-size: 0.86em;
+        text-decoration: none;
+        background: $card;
+        border: 1px solid $light-gray;
+        border-radius: 999px;
+
+        &:after {
+          content: "\00a0\2197\FE0E";
+        }
+
+        &:hover {
+          color: #fff;
+          background: $primary-color;
+          border-color: $primary-color;
+        }
+      }
+    }
+  }
+}
