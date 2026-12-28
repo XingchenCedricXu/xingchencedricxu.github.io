@@ -9,6 +9,7 @@ redirect_from:
 ---
 
 *Expanding Intelligence. Advancing Humanity.*
+{: .tagline}
 
 I am a Postdoctoral Research Fellow affiliated with the Center for Science of Science & Innovation at Kellogg, led by [Dashun Wang](https://www.dashunwang.com/). I am also affiliated with the Northwestern Innovation Institute (NII) and the Ryan Institute on Complexity. We're building new platforms to strengthen the connection between academia and industry. More soon on our "startup" effort to explore first-order research questions and build real applications.
 
@@ -25,5 +26,7 @@ I enjoy diving deep into data patterns and modeling techniques so that I underst
 For professional contact, please email cedric.x.xu@gmail.com. (For communication within NU, please search "Xingchen Xu" in the email system.)
 
 *Note: Only the papers listed on this website represent my views.*
+{: .fine-print}
 
 *Updated: 2026/12*
+{: .fine-print}

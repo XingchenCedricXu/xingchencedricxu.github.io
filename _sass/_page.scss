@@ -77,14 +77,30 @@
 
   a {
     text-decoration: underline;
+    text-decoration-color: rgba($link-color, 0.4);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
 
     &:hover {
       text-decoration: underline;
+      text-decoration-color: currentColor;
 
       img {
         box-shadow: 0 0 10px rgba(#000, 0.25);
       }
     }
+  }
+
+  /* motto under a page title: add {: .tagline} below the paragraph */
+  .tagline {
+    color: $primary-color;
+  }
+
+  /* small closing notes: add {: .fine-print} below the paragraph */
+  .fine-print {
+    margin-bottom: 0.4em;
+    color: $gray;
+    font-size: 0.85em;
   }
 
   dt {

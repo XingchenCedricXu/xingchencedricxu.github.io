@@ -1,0 +1,48 @@
+/* ==========================================================================
+   ROW LISTS
+   Applies to pages with `classes: rows` in their front matter: top-level
+   bullet lists become hairline-separated rows, matching the research page.
+
+   - **Label:** text        -> bold text shows in the accent colour
+   - nested lists keep their bullets
+
+   Add `dated` (`classes: rows dated`) to set the leading bold text of each
+   row, e.g. a year, in a column of its own.
+   ========================================================================== */
+
+.rows .page__content {
+
+  > ul {
+    margin: 0 0 1em;
+    padding: 0;
+    list-style: none;
+
+    > li {
+      margin: 0;
+      padding: 0.6em 0;
+      line-height: 1.45;
+      border-bottom: 1px solid $border-color;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+
+      strong {
+        color: $primary-color;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+.rows.dated .page__content > ul > li {
+  $label-width: 6.75em;
+  padding-left: $label-width;
+
+  > strong:first-child {
+    float: left;
+    width: $label-width;
+    margin-left: -$label-width;
+    font-variant-numeric: tabular-nums;
+  }
+}

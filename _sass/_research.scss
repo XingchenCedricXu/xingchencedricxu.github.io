@@ -58,13 +58,9 @@
       /* titles stay ink so the journal and award lines carry the accent */
       > a {
         color: $text-color;
-        text-decoration-color: $light-gray;
-        text-decoration-thickness: 1px;
-        text-underline-offset: 0.2em;
 
         &:hover {
           color: $primary-color;
-          text-decoration-color: $primary-color;
         }
       }
     }
