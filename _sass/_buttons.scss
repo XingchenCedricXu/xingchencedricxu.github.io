@@ -23,7 +23,7 @@
   cursor: pointer;
 
   &:hover {
-    background-color: mix(white, #000, 20%);
+    background-color: mix(#000, $primary-color, 20%);
   }
 
   .icon {
@@ -48,13 +48,14 @@
   /* for dark backgrounds */
 
   &--inverse {
-    color: $gray !important;
+    color: $primary-color !important;
     border: 1px solid $light-gray !important; /* override*/
-    background-color: #fff;
+    background-color: $card;
 
     &:hover {
       color: #fff !important;
-      border-color: $gray;
+      border-color: $primary-color !important;
+      background-color: $primary-color;
     }
   }
 

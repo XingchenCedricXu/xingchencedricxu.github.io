@@ -88,7 +88,7 @@
 
     @include breakpoint($large) {
       padding: 5px;
-      border: 1px solid $border-color;
+      border: 1px solid $light-gray;
     }
   }
 }
@@ -220,6 +220,11 @@
     white-space: nowrap;
   }
 
+  /* one accent colour for every icon, instead of per-brand colours */
+  &.social-icons i {
+    color: $primary-color;
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
@@ -231,6 +236,7 @@
     text-decoration: none;
 
     &:hover {
+      color: $primary-color;
       text-decoration: underline;
     }
   }
