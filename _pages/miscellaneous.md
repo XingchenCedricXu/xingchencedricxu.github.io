@@ -1,6 +1,7 @@
 ---
 title: "Miscellaneous"
 permalink: /miscellaneous/
+classes: rows
 author_profile: true
 ---
 
