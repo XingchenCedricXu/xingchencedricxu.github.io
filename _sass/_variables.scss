@@ -47,20 +47,31 @@ $type-size-8                : 0.625em;  // ~10px
    Colors
    ========================================================================== */
 
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
-$lighter-gray               : mix(#fff, $gray, 90%);
+/* palette: warm paper, near-black ink, purple accent */
+$ink                        : #201d26;
+$ink-soft                   : #454050;
+$muted                      : #6a6574;
+$paper                      : #fbfaf7;
+$card                       : #fff;
+$purple                     : #4e2a84;
+$purple-soft                : #efe9f7;
+$purple-line                : #d9cdea;
+$rule                       : #e8e4dc;
 
-$body-color                 : #fff;
-$background-color           : #fff;
-$code-background-color      : #fafafa;
+$gray                       : $muted;
+$dark-gray                  : $ink-soft;
+$darker-gray                : $ink;
+$light-gray                 : $purple-line; // accent outlines (chips, pagination)
+$lighter-gray               : $purple-soft; // soft fills (table heads, hovers)
+
+$body-color                 : $paper;
+$background-color           : $paper;
+$code-background-color      : $card;
 $code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
-$border-color               : $lighter-gray;
+$text-color                 : $ink;
+$border-color               : $rule;
 
-$primary-color              : #7a8288;
+$primary-color              : $purple;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -90,11 +101,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $info-color;
+$link-color                 : $primary-color;
 $link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$link-color-visited         : $link-color;
+$masthead-link-color        : $muted;
+$masthead-link-color-hover  : $primary-color;
 
 
 /*
