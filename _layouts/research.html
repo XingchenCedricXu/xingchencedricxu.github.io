@@ -1,0 +1,32 @@
+---
+layout: single
+---
+{% comment %}
+  Research page: swaps the plain-text markers typed in the Markdown for drawn
+  icons, so they look the same on every device. Keep typing the markers as
+  before:
+
+    1. *Title ...      first or co-first author
+    1. +Title ...      first author's inaugural first-authored paper
+        - ● `Tag`      conducted (almost) all of the empirical analyses
+        - ◑ `Tag`      conducted part of the empirical analyses
+
+  and quote them in the key at the top of the page as “*”, “+”, “●”, “◑”.
+{% endcomment %}
+{% capture first %}<span class="marker marker--first" role="img" aria-label="First or co-first author" title="First or co-first author"></span>{% endcapture %}
+{% capture inaugural %}<span class="marker marker--inaugural" role="img" aria-label="First author's inaugural first-authored paper" title="First author's inaugural first-authored paper"></span>{% endcapture %}
+{% capture full %}<span class="marker marker--full" role="img" aria-label="Conducted (almost) all of the empirical analyses" title="I conducted (almost) all of the empirical analyses"></span>{% endcapture %}
+{% capture part %}<span class="marker marker--part" role="img" aria-label="Conducted part of the empirical analyses" title="I conducted part of the empirical analyses"></span>{% endcapture %}
+{% capture li_first %}<li>{{ first }}{% endcapture %}
+{% capture li_inaugural %}<li>{{ inaugural }}{% endcapture %}
+{% capture li_full %}<li>{{ full }}{% endcapture %}
+{% capture li_part %}<li>{{ part }}{% endcapture %}
+{{ content
+  | replace: '<li>*', li_first
+  | replace: '<li>+', li_inaugural
+  | replace: '<li>● ', li_full
+  | replace: '<li>◑ ', li_part
+  | replace: '“*”', first
+  | replace: '“+”', inaugural
+  | replace: '“●”', full
+  | replace: '“◑”', part }}

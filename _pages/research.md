@@ -1,6 +1,7 @@
 ---
 title: "Research"
 permalink: /research/
+layout: research
 classes: research
 author_profile: true
 ---

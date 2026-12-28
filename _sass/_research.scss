@@ -15,11 +15,50 @@
   /* a backdrop of its own, so the motto image below has something to blend with */
   background: $background-color;
 
+  /* markers, drawn rather than typed so they look the same on every device
+     (the research layout swaps them in for the *, +, ● and ◑ in the Markdown) */
+  .marker {
+    display: inline-block;
+    width: 0.82em;
+    height: 0.82em;
+    margin-right: 0.3em;
+    vertical-align: -0.06em;
+    background: $primary-color;
+  }
+
+  /* first or co-first author: star */
+  .marker--first {
+    clip-path: polygon(50% 0%, 61.8% 34.5%, 97.6% 34.5%, 68.6% 56.5%, 79.4% 91%, 50% 69.5%, 20.6% 91%, 31.4% 56.5%, 2.4% 34.5%, 38.2% 34.5%);
+  }
+
+  /* first author's inaugural first-authored paper: four-point sparkle */
+  .marker--inaugural {
+    clip-path: polygon(50% 0%, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0% 50%, 40% 40%);
+  }
+
+  /* empirical analyses: all (solid disc) or part (half-filled disc) */
+  .marker--full,
+  .marker--part {
+    width: 0.68em;
+    height: 0.68em;
+    vertical-align: -0.02em;
+    border-radius: 50%;
+  }
+
+  .marker--part {
+    background: linear-gradient(90deg, transparent 50%, $primary-color 50%);
+    box-shadow: inset 0 0 0 1.5px $primary-color;
+  }
+
   /* key to the markers, above the first section */
   > p {
     margin-bottom: 0.5em;
     color: $gray;
     font-size: 0.9em;
+  }
+
+  > p .marker {
+    margin-right: 0.05em;
   }
 
   /* blend the motto image's white backdrop into the page */
